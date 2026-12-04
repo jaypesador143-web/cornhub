@@ -1,0 +1,12 @@
+body {
+    background: linear-gradient(to left, black, navy, black);
+}
+
+img {
+    margin-right: 50px;
+}
+
+.sept27 {
+    color: white;
+    font-size: 15px;
+}

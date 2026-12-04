@@ -1,0 +1,62 @@
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: url("C:\\Users\\pesad\\CrossDevice\\OPPO A95 (1)\\storage\\Pictures\\Instagram\\IMG_20261019_073201_622.jpg") 
+    no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 30px;
+  }
+
+
+.image {
+    color: black;
+    font-size: 30px;
+}
+
+.stories {
+  color: black;
+    font-size: 29px;
+}
+
+.image:hover {
+    background-color: brown;
+    transform: scale(1.2);
+    border: 1px;
+    border-radius: 10px;
+    padding: 10px;
+    padding-right: 5px;
+}
+
+.stories:hover {
+    background-color: brown;
+    transform: scale(1.2);
+    border: 1px;
+    border-radius: 10px;
+    padding: 8px;
+    padding-right: 5px;
+}
+
+abbr {
+    font-size: 150px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.innerText {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+li {
+  text-align: center;
+  background-color: white;
+  border-radius: 10px;
+  width: 45%;
+  margin-left: 28%;
+}
+
+a {
+  text-decoration: none;
+}
